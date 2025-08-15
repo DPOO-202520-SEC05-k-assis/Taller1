@@ -1,0 +1,13 @@
+tipo:Extra:7000:2000.0
+tipo:Corriente:800:10000.0
+tipo:Gas:500:300.0
+tipo:Diesel:3000:200.0
+surtidor:Karime:Extra:0.0:Corriente:0.0:Gas:0.0:Diesel:0.0
+surtidor:Ramon:Extra:0.0:Corriente:0.0:Gas:0.0:Diesel:0.0
+surtidor:Pachito:Extra:0.0:Corriente:0.0:Gas:0.0:Diesel:0.0
+surtidor:Juliana:Extra:0.0:Corriente:0.0:Gas:0.0:Diesel:0.0
+empleado:Karime:0
+empleado:Pachito:0
+empleado:Juliana:0
+empleado:Ramon:0
+empleado:Mariajose:0
